@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마케터 포트폴리오 | 프리랜서 마케터</title>
+    
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">Marketer<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="greeting">안녕하세요, 성과를 만드는</h2>
+            <h1 class="name">마케터 <span>홍길동</span>입니다.</h1>
+            <p class="job-title">데이터 기반의 퍼포먼스 & 콘텐츠 마케터</p>
+            <p class="intro-text">
+                크리에이티브한 기획력과 철저한 데이터 분석을 통해 타겟 고객의 마음을 사로잡고,<br>
+                비즈니스의 실질적인 성장을 견인합니다.
+            </p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn primary-btn">포트폴리오 보기</a>
+                <a href="#contact" class="btn secondary-btn">연락하기</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <!-- Using a high-quality placeholder image for now -->
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="프로필 사진">
+            </div>
+            <div class="floating-badge badge-1">
+                <i class="fas fa-chart-line"></i>
+                <span>Data Driven</span>
+            </div>
+            <div class="floating-badge badge-2">
+                <i class="fas fa-lightbulb"></i>
+                <span>Creative</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>저의 여정과 강점을 소개합니다</p>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-card education">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>학력</h3>
+                <ul>
+                    <li>
+                        <strong>OO대학교 마케팅학과 학사</strong>
+                        <span>2016.03 - 2020.02</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="about-card experience">
+                <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>경력</h3>
+                <ul>
+                    <li>
+                        <strong>프리랜서 퍼포먼스 마케터</strong>
+                        <span>2022.01 - 현재</span>
+                        <p>다수의 B2B, B2C 기업 디지털 캠페인 운영</p>
+                    </li>
+                    <li>
+                        <strong>OO광고대행사 콘텐츠팀 주임</strong>
+                        <span>2020.03 - 2021.12</span>
+                        <p>SNS 콘텐츠 기획 및 채널 관리</p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="about-card strengths">
+                <div class="card-icon"><i class="fas fa-star"></i></div>
+                <h3>강점 및 직무 목표</h3>
+                <p><strong>강점:</strong> 트렌드를 빠르게 파악하여 타겟에 맞는 콘텐츠를 기획하는 능력과, GA 등 분석 툴을 활용해 캠페인을 최적화하는 역량을 보유하고 있습니다.</p>
+                <p><strong>목표:</strong> 단순한 광고 집행을 넘어, 브랜드의 철학을 전달하고 팬덤을 구축하는 전략적 마케터로 성장하는 것입니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section dark-bg">
+        <div class="section-header">
+            <h2>Portfolio</h2>
+            <p>성과로 증명하는 주요 프로젝트</p>
+        </div>
+        
+        <!-- Projects will be dynamically inserted here via main.js -->
+        <div id="projects-container" class="portfolio-container">
+        </div>
+
+        <div class="performance-chart-section">
+            <h3>주요 마케팅 성과 시각화</h3>
+            <div class="charts-container">
+                <div class="chart-wrapper">
+                    <canvas id="conversionChart"></canvas>
+                </div>
+                <div class="chart-wrapper">
+                    <canvas id="reachChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-header">
+            <h2>Skills</h2>
+            <p>다양한 툴과 역량을 활용합니다</p>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skill-group">
+                <h3>마케팅 역량</h3>
+                <div id="marketing-skills" class="skill-list">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+            
+            <div class="skill-group">
+                <h3>툴 활용 능력</h3>
+                <div id="tool-skills" class="skill-list">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-header">
+            <h2>Contact</h2>
+            <p>새로운 기회를 기다리고 있습니다</p>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-cards">
+                <a href="mailto:example@email.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>example@email.com</p>
+                </a>
+                
+                <a href="tel:010-1234-5678" class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Phone</h3>
+                    <p>010-1234-5678</p>
+                </a>
+                
+                <a href="https://linkedin.com" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/honggildong</p>
+                </a>
+            </div>
+            
+            <div class="resume-download">
+                <a href="dummy.pdf" download class="btn primary-btn download-btn">
+                    <i class="fas fa-file-pdf"></i> 포트폴리오 PDF 다운로드
+                </a>
+                <p class="download-note">* 현재는 샘플 파일(dummy.pdf)이 연결되어 있습니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Marketer Portfolio. All rights reserved.</p>
+    </footer>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+</html>
